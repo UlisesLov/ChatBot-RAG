@@ -1,0 +1,11 @@
+.venv/
+chroma_db/
+cache_guia/
+output/
+output_guia/
+__pycache__/
+*.pdf
+.DS_Store
+*.log
+node_modules/
+.next/
