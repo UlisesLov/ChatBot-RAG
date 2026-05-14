@@ -1,0 +1,44 @@
+.button {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--accent-glow) 0%, #c0392b 100%);
+  color: white;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-glow), 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 9998;
+  overflow: hidden;
+}
+
+.button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 50px rgba(233, 69, 96, 0.3), 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.button:active {
+  transform: scale(0.95);
+}
+
+.button svg {
+  transition: transform 0.3s ease;
+}
+
+.open svg {
+  transform: rotate(90deg);
+}
+
+@media (max-width: 480px) {
+  .button {
+    bottom: 16px;
+    right: 16px;
+  }
+}
